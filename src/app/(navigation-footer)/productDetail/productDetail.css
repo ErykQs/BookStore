@@ -1,0 +1,398 @@
+/* Detail */
+/* Header */
+.section-detail .section-detail-container .page-link li + li {
+  margin-left: 10px;
+}
+
+.section-detail .section-detail-container .page-link li + li::before {
+  color: var(--title-color);
+  content: "/";
+  display: inline-block;
+  margin-right: 10px;
+}
+
+/* Body */
+/* Description */
+
+.section-detail .detail-container .detail .product-content .product-detail p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.section-detail
+  .detail-container
+  .detail
+  .product-content
+  .purchase-info
+  .purchase-btn:hover
+  p {
+  clip-path: circle(0px at 125px 27.5px);
+}
+
+/* Responsive */
+/* 576px - 1px */
+@media (max-width: calc(576px - 1px)) {
+  .section-detail .section-detail-container {
+    max-width: 300px;
+  }
+  .section-detail .detail-container .detail {
+    max-width: 300px;
+    flex-direction: column;
+  }
+  .section-detail .detail-container .detail .product-imgs {
+    width: 100%;
+  }
+  .section-detail .detail-container .detail .product-content {
+    width: 100%;
+  }
+  .section-detail .product-view-info {
+    max-width: 300px;
+  }
+  .section-detail .product-reviews {
+    max-width: 300px;
+  }
+  .section-detail .product-reviews .review-list {
+    flex-direction: column;
+  }
+  .section-detail .product-reviews .review-list .review-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .section-detail .product-reviews .review-list .review-item .review {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .section-detail .product-reviews .review-list .review-item .rating-details {
+    width: 100%;
+  }
+
+  .section-detail
+    .product-reviews
+    .review-list
+    .review-item
+    .rating-details
+    > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+
+  .section-detail
+    .product-reviews
+    .review-list
+    .review-item
+    .rating-details
+    > div
+    > span:first-child {
+    width: 50px;
+    text-align: right;
+    margin-right: 10px;
+  }
+
+  .section-detail
+    .product-reviews
+    .review-list
+    .review-item
+    .rating-details
+    > div
+    > div {
+    flex-grow: 1;
+  }
+
+  .section-detail
+    .product-reviews
+    .review-list
+    .review-item
+    .rating-details
+    > div
+    > span:last-child {
+    width: 50px;
+    text-align: left;
+    margin-left: 10px;
+  }
+  .section-detail .product-reviews .review-list .add-comment {
+    width: 100%;
+    margin: 0 0 40px 0;
+  }
+  .section-detail .product-reviews .review-list .add-comment .btn-review {
+    margin: 5px;
+  }
+  .section-detail
+    .product-reviews
+    .review-list
+    .add-comment
+    .modal-comment
+    .modal-item {
+    width: 90%;
+  }
+  .section-detail
+    .product-view-info
+    .product-view-tab-content-ad
+    .product-view-tab-content-additional
+    .data-table {
+    width: 100%;
+  }
+}
+
+/* 768px - 1px */
+@media (min-width: 576px) and (max-width: calc(768px - 1px)) {
+  .section-detail .section-detail-container {
+    max-width: 500px;
+  }
+  .section-detail .detail-container .detail {
+    max-width: 500px;
+    flex-direction: column;
+  }
+  .section-detail .detail-container .detail .product-imgs {
+    width: 100%;
+  }
+  .section-detail .detail-container .detail .product-content {
+    width: 100%;
+  }
+  .section-detail .product-view-info {
+    max-width: 500px;
+  }
+  .section-detail .product-reviews {
+    max-width: 500px;
+  }
+  .section-detail .product-reviews .review-list {
+    flex-direction: column;
+  }
+  .section-detail .product-reviews .review-list .review-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .section-detail .product-reviews .review-list .review-item .review {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .section-detail .product-reviews .review-list .review-item .rating-details {
+    width: 100%;
+  }
+
+  .section-detail
+    .product-reviews
+    .review-list
+    .review-item
+    .rating-details
+    > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+
+  .section-detail
+    .product-reviews
+    .review-list
+    .review-item
+    .rating-details
+    > div
+    > span:first-child {
+    width: 50px;
+    text-align: right;
+    margin-right: 10px;
+  }
+
+  .section-detail
+    .product-reviews
+    .review-list
+    .review-item
+    .rating-details
+    > div
+    > div {
+    flex-grow: 1;
+  }
+
+  .section-detail
+    .product-reviews
+    .review-list
+    .review-item
+    .rating-details
+    > div
+    > span:last-child {
+    width: 50px;
+    text-align: left;
+    margin-left: 10px;
+  }
+  .section-detail .product-reviews .review-list .add-comment {
+    width: 100%;
+    margin: 0 0 40px 0;
+  }
+  .section-detail .product-reviews .review-list .add-comment .btn-review {
+    margin: 5px;
+  }
+  .section-detail
+    .product-reviews
+    .review-list
+    .add-comment
+    .modal-comment
+    .modal-item {
+    width: 100%;
+  }
+  .section-detail
+    .product-view-info
+    .product-view-tab-content-ad
+    .product-view-tab-content-additional
+    .data-table {
+    width: 100%;
+  }
+}
+
+/* 992px - 1px */
+@media (min-width: 768px) and (max-width: calc(992px - 1px)) {
+  .section-detail .section-detail-container {
+    max-width: 700px;
+  }
+  .section-detail .detail-container .detail {
+    max-width: 700px;
+    flex-direction: column;
+  }
+  .section-detail .detail-container .detail .product-imgs {
+    width: 100%;
+  }
+  .section-detail .detail-container .detail .product-content {
+    width: 100%;
+  }
+  .section-detail .product-view-info {
+    max-width: 700px;
+  }
+  .section-detail .product-reviews {
+    max-width: 700px;
+  }
+  .section-detail .product-reviews .review-list {
+    margin-bottom: 15px;
+  }
+  .section-detail .product-reviews .review-list .review-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .section-detail .product-reviews .review-list .review-item .review {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .section-detail .product-reviews .review-list .review-item .rating-details {
+    width: 100%;
+  }
+
+  .section-detail
+    .product-reviews
+    .review-list
+    .review-item
+    .rating-details
+    > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+
+  .section-detail
+    .product-reviews
+    .review-list
+    .review-item
+    .rating-details
+    > div
+    > span:first-child {
+    width: 50px;
+    text-align: right;
+    margin-right: 10px;
+  }
+
+  .section-detail
+    .product-reviews
+    .review-list
+    .review-item
+    .rating-details
+    > div
+    > div {
+    flex-grow: 1;
+  }
+
+  .section-detail
+    .product-reviews
+    .review-list
+    .review-item
+    .rating-details
+    > div
+    > span:last-child {
+    width: 50px;
+    text-align: left;
+    margin-left: 10px;
+  }
+
+  .section-detail .product-reviews .review-list .add-comment .btn-review {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  .section-detail
+    .product-view-info
+    .product-view-tab-content-ad
+    .product-view-tab-content-additional
+    .data-table {
+    width: 100%;
+  }
+}
+
+/* 1200px - 1px */
+@media (min-width: 992px) and (max-width: calc(1200px - 1px)) {
+  .section-detail .section-detail-container {
+    max-width: 900px;
+  }
+  .section-detail .detail-container .detail {
+    max-width: 900px;
+    flex-direction: column;
+  }
+  .section-detail .detail-container .detail .product-imgs {
+    width: 100%;
+  }
+  .section-detail .detail-container .detail .product-content {
+    width: 100%;
+  }
+  .section-detail .product-view-info {
+    max-width: 900px;
+  }
+  .section-detail .product-reviews {
+    max-width: 900px;
+  }
+}
+
+/* 1300px */
+@media (min-width: 1200px) and (max-width: 1300px) {
+  .section-detail .section-detail-container {
+    max-width: 1200px;
+  }
+  .section-detail .detail-container .detail {
+    max-width: 1200px;
+  }
+  .section-detail .product-view-info {
+    max-width: 1200px;
+  }
+  .section-detail .product-reviews {
+    max-width: 1200px;
+  }
+}

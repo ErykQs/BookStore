@@ -1,0 +1,91 @@
+/* Wish List */
+/* Header */
+.section-wish-list .section-wish-list-container .page-link li + li {
+  margin-left: 10px;
+}
+
+.section-wish-list .section-wish-list-container .page-link li + li::before {
+  color: var(--title-color);
+  content: "/";
+  display: inline-block;
+  margin-right: 10px;
+}
+
+/* Responsive */
+/* 576px - 1px */
+@media (max-width: calc(576px - 1px)) {
+  .section-wish-list {
+    margin-top: 35px;
+  }
+  .section-wish-list .section-wish-list-container {
+    max-width: 300px;
+  }
+  .section-wish-list .wish-list-container .wish-list {
+    max-width: 300px;
+    flex-direction: column;
+  }
+  .section-wish-list .wish-list-container .wish-list .wish-list-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 768px - 1px */
+@media (min-width: 576px) and (max-width: calc(768px - 1px)) {
+  .section-wish-list {
+    margin-top: 35px;
+  }
+  .section-wish-list .section-wish-list-container {
+    max-width: 500px;
+  }
+  .section-wish-list .wish-list-container .wish-list {
+    max-width: 500px;
+    flex-direction: column;
+  }
+  .section-wish-list .wish-list-container .wish-list .wish-list-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 992px - 1px */
+@media (min-width: 768px) and (max-width: calc(992px - 1px)) {
+  .section-wish-list {
+    margin-top: 35px;
+  }
+  .section-wish-list .section-wish-list-container {
+    max-width: 700px;
+  }
+  .section-wish-list .wish-list-container .wish-list {
+    max-width: 700px;
+    flex-direction: column;
+  }
+  .section-wish-list .wish-list-container .wish-list .wish-list-box {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* 1200px - 1px */
+@media (min-width: 992px) and (max-width: calc(1200px - 1px)) {
+  .section-wish-list {
+    margin-top: 35px;
+  }
+  .section-wish-list .section-wish-list-container {
+    max-width: 900px;
+  }
+  .section-wish-list .wish-list-container .wish-list {
+    max-width: 900px;
+    flex-direction: column;
+  }
+  .section-wish-list .wish-list-container .wish-list .wish-list-box {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* 1300px */
+@media (min-width: 1200px) and (max-width: 1300px) {
+  .section-wish-list .section-wish-list-container {
+    max-width: 1200px;
+  }
+  .section-wish-list .wish-list-container .wish-list {
+    max-width: 1200px;
+  }
+}
